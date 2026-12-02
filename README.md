@@ -1,6 +1,6 @@
 # SHEKINAH TC: sitio web
 
-Entorno de desarrollo local para la Iglesia Cristiana Shekinah TC - Templo Central. WordPress se ejecuta mediante WordPress Playground, con PHP WebAssembly y base de datos SQLite persistente en `wordpress-playground/wp-content/database/`. Este entorno es para desarrollo y no está publicado.
+Entorno de desarrollo local para la Iglesia Cristiana Shekinah Templo Central. WordPress se ejecuta mediante WordPress Playground, con PHP WebAssembly y base de datos SQLite persistente en `wordpress-playground/wp-content/database/`. Este entorno es para desarrollo y no está publicado.
 
 ## Requisitos y ejecución
 

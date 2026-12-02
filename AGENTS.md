@@ -2,11 +2,11 @@
 
 ## Nombre del proyecto
 
-Usar «Shekinah TC» como nombre visible y «ShekinahTC» cuando el formato técnico requiera una sola palabra. Conservar las rutas y cuentas existentes que no deban cambiar para evitar enlaces rotos.
+Usar «Shekinah TC» como nombre abreviado y «Shekinah Templo Central» cuando se escriba el nombre completo; no combinar «TC» y «Templo Central» en la misma denominación. Usar «ShekinahTC» cuando el formato técnico requiera una sola palabra. Conservar las rutas y cuentas existentes que no deban cambiar para evitar enlaces rotos.
 
 ## Objetivo y alcance
 
-Crear por fases un sitio web en español para la Iglesia Cristiana Shekinah TC - Templo Central. Debe dar la bienvenida a visitantes, explicar la iglesia y facilitar la visita, el contacto y el acceso a predicaciones. El público incluye personas nuevas, familias y miembros. La web de Vida & Gozo es la referencia favorita del pastor; úsala como inspiración, sin copiar textos ajenos ni presentar contenido inventado como oficial.
+Crear por fases un sitio web en español para la Iglesia Cristiana Shekinah Templo Central. Debe dar la bienvenida a visitantes, explicar la iglesia y facilitar la visita, el contacto y el acceso a predicaciones. El público incluye personas nuevas, familias y miembros. La web de Vida & Gozo es la referencia favorita del pastor; úsala como inspiración, sin copiar textos ajenos ni presentar contenido inventado como oficial.
 
 ## Forma de trabajo y aprobaciones
 
@@ -92,5 +92,7 @@ Revisar las guías aplicables en `style-guides/`; si no existen, aplicar convenc
 Para cuentas, datos personales, permisos o servicios: aplicar mínimo acceso y minimización, validar operaciones sensibles en el componente de confianza y considerar recuperación y eliminación. Revisar instrucciones de seguridad antes de integraciones, esquemas u operaciones sensibles. No presentar medidas no implementadas como garantías.
 
 Mantener `README.md` y `CHANGELOG.md` acordes con el estado real desde las primeras pruebas. Por cada cambio de código del sitio web, crear un PDF nuevo en `aprendizaje/`, en español y nivel intermedio, conservando los anteriores. Explicar solicitud, cambios y pendientes; árbol del proyecto y mapa de archivos; funcionamiento, fragmentos con ruta, guías y reglas aplicadas, pruebas y limitaciones, e imágenes cuando aporten valor. En cambios existentes, representar eliminaciones en rojo tachado, adiciones en verde y contexto en negro; archivos o bloques totalmente nuevos en negro. No se requiere PDF para cambios de documentación, instrucciones, configuración del entorno ajena al código del sitio ni si el único cambio es crear una imagen.
+
+Cuando un cambio se realice en el administrador de WordPress y el PDF de cambios de código corresponda, incluir capturas reales de las pantallas administrativas relevantes, si se pueden obtener, y explicar en español la ruta de menús y los pasos para que una persona principiante pueda reproducirlo. No mostrar contraseñas, datos personales ni información sensible; si no es posible capturar o incorporar una pantalla, indicar la limitación. Esta preferencia no amplía los casos en que se debe generar un PDF.
 
 Al cerrar cada módulo indicar qué se implementó, pruebas y resultados, pendientes, y ubicación de captura y PDF cuando correspondan. Esperar aprobación antes de la siguiente fase importante.

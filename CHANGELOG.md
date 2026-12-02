@@ -12,3 +12,4 @@
 - El menú principal se puede editar desde WordPress; se comprobó guardando y restaurando una etiqueta de prueba.
 - Añadida vista previa pública de solo lectura para compartir temporalmente mediante ngrok y documentados los pasos de inicio y cierre.
 - Actualizada la identidad visible del sitio a Shekinah TC.
+- Corregida la duplicación entre TC y Templo Central en el nombre completo.

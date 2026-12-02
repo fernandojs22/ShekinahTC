@@ -5,8 +5,8 @@ add_action( 'after_setup_theme', function () {
     add_theme_support( 'automatic-feed-links' );
 } );
 add_action( 'wp_enqueue_scripts', function () {
-    wp_enqueue_style( 'shekinah-style', get_stylesheet_uri(), array(), '0.3.2' );
-    wp_enqueue_script( 'shekinah-navigation', get_template_directory_uri() . '/navigation.js', array(), '0.3.2', true );
+    wp_enqueue_style( 'shekinah-style', get_stylesheet_uri(), array(), '0.3.3' );
+    wp_enqueue_script( 'shekinah-navigation', get_template_directory_uri() . '/navigation.js', array(), '0.3.3', true );
 } );
 
 /** Make the primary menu editable in WordPress. */
