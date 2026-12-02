@@ -1,0 +1,14 @@
+{
+  "name": "@shekinah/shekinah",
+  "version": "1.0.0",
+  "description": "Entorno local de WordPress para SHEKINAH TC",
+  "scripts": {
+    "start": "wp-playground-cli server --mount-before-install \"$PWD/wordpress-playground:/wordpress\" --wordpress-install-mode install-from-existing-files-if-needed --login --port 9400 --workers 1",
+    "preview:public": "node scripts/public-preview.cjs"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "@wp-playground/cli": "3.1.67"
+  },
+  "private": true
+}

@@ -1,0 +1,4 @@
+node_modules/
+wordpress-playground/wp-content/database/
+wordpress-playground/wp-content/uploads/
+.DS_Store

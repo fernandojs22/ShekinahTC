@@ -1,0 +1,38 @@
+<?php
+/** Portada basada en la maqueta aprobada; páginas internas pendientes. */
+$home = home_url( '/' );
+$pending = $home . '#en-preparacion';
+$assets = get_template_directory_uri() . '/assets/maqueta/';
+?>
+<!doctype html>
+<html <?php language_attributes(); ?>>
+<head><meta charset="<?php bloginfo( 'charset' ); ?>"><meta name="viewport" content="width=device-width, initial-scale=1"><?php wp_head(); ?><noscript><style>@media(max-width:850px){.nav{display:flex}.menu-toggle{display:none}}</style></noscript></head>
+<body <?php body_class(); ?>>
+<?php wp_body_open(); ?>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="header"><div class="wrap header-inner">
+  <a class="brand" href="<?php echo esc_url( $home ); ?>"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/logo.jpg' ); ?>" alt=""><span class="brand-name">SHEKINAH TC<small>Templo Central</small></span></a>
+  <button class="menu-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false">Menú <span aria-hidden="true">☰</span></button>
+  <nav class="nav" id="primary-navigation" aria-label="Navegación principal">
+    <?php if ( ! shekinah_primary_menu() ) : ?>
+    <a class="nav-current" href="<?php echo esc_url( $home ); ?>" aria-current="page">Inicio</a>
+    <details><summary>Nosotros</summary><div class="dropdown"><a href="<?php echo esc_url( $pending ); ?>">Quiénes somos</a><a href="<?php echo esc_url( $pending ); ?>">Misión, visión y valores</a><a href="<?php echo esc_url( $pending ); ?>">Lo que creemos</a><a href="<?php echo esc_url( $pending ); ?>">Pastores y líderes</a></div></details>
+    <details><summary>Conéctate</summary><div class="dropdown"><a href="<?php echo esc_url( $pending ); ?>">Células de Gales</a><a href="<?php echo esc_url( $pending ); ?>">Ministerios</a><a href="<?php echo esc_url( $pending ); ?>">Escuela Bíblica</a><a href="<?php echo esc_url( $pending ); ?>">Escríbenos</a></div></details>
+    <a href="https://www.youtube.com/@ishekinahtc">Multimedia</a><a href="<?php echo esc_url( $pending ); ?>">Dádivas</a><a href="<?php echo esc_url( $home . '#visitanos' ); ?>">Visítanos</a>
+    <?php endif; ?>
+  </nav>
+</div></header>
+<main id="contenido">
+  <section class="hero" style="--hero-image:url('<?php echo esc_url( $assets . 'adoracion-hero.jpg' ); ?>')"><div class="wrap hero-inner"><p class="hero-welcome">Bienvenidos a Shekinah TC Templo Central</p><h1>Hay un lugar<br>para ti</h1><div class="actions"><a class="button button-gold" href="#visitanos">Planifica tu visita</a><a class="button button-outline-light" href="https://www.youtube.com/@ishekinahtc"><span aria-hidden="true">▶</span> Ver en línea</a></div></div></section>
+  <section class="visit-strip" id="visitanos" aria-label="Nuestros encuentros"><div class="wrap visit-inner"><h2>Nuestros<br>encuentros</h2><div class="visit-item"><span class="visit-icon" aria-hidden="true">▦</span><p><strong>Domingos</strong><br>9:30 a. m. y 11:30 a. m.</p></div><div class="visit-item"><span class="visit-icon" aria-hidden="true">▦</span><p><strong>Martes</strong><br>7:30 p. m.</p></div><div class="visit-item"><span class="visit-icon" aria-hidden="true">⌖</span><p><strong>Santo Domingo</strong></p></div></div></section>
+  <section class="intro"><div class="wrap intro-grid"><div><h2>Una familia para<br>crecer en la fe</h2><span class="gold-rule" aria-hidden="true"></span><p>En Shekinah TC Templo Central somos una familia de fe que ama a Dios, sirve a las personas y camina junta para crecer en Cristo, edificando vidas, familias y nuestra ciudad.</p><a class="button button-outline" href="<?php echo esc_url( $pending ); ?>">Conoce más de nosotros <span aria-hidden="true">→</span></a></div><img class="intro-photo" src="<?php echo esc_url( $assets . 'biblia.jpg' ); ?>" alt="Una Biblia abierta sobre una mesa iluminada por el sol" loading="lazy"></div></section>
+  <section class="connect" aria-labelledby="connect-title"><div class="wrap"><div class="section-heading"><span></span><h2 id="connect-title">Conéctate</h2><span></span></div><div class="cards">
+    <article class="card"><img src="<?php echo esc_url( $assets . 'celulas.jpg' ); ?>" alt="" loading="lazy"><div class="card-content"><span class="card-icon" aria-hidden="true">♧</span><div><h3>Células de Gales</h3><p>Grupos pequeños donde crecemos, nos conectamos y nos apoyamos en la fe.</p></div><a href="<?php echo esc_url( $pending ); ?>" aria-label="Células de Gales: información en preparación">→</a></div></article>
+    <article class="card"><img src="<?php echo esc_url( $assets . 'ministerios.jpg' ); ?>" alt="" loading="lazy"><div class="card-content"><span class="card-icon" aria-hidden="true">♧</span><div><h3>Ministerios</h3><p>Descubre cómo puedes servir y ser parte de lo que Dios está haciendo.</p></div><a href="<?php echo esc_url( $pending ); ?>" aria-label="Ministerios: información en preparación">→</a></div></article>
+    <article class="card"><img src="<?php echo esc_url( $assets . 'escuela.jpg' ); ?>" alt="" loading="lazy"><div class="card-content"><span class="card-icon" aria-hidden="true">▤</span><div><h3>Escuela Bíblica</h3><p>Fundamenta tu vida en la Palabra y sigue creciendo en tu relación con Dios.</p></div><a href="<?php echo esc_url( $pending ); ?>" aria-label="Escuela Bíblica: información en preparación">→</a></div></article>
+  </div></div></section>
+  <section class="messages"><div class="wrap messages-grid"><a class="video-preview" href="https://www.youtube.com/@ishekinahtc" aria-label="Ver mensajes en el canal de YouTube de Shekinah TC"><img src="<?php echo esc_url( $assets . 'mensajes.jpg' ); ?>" alt="" loading="lazy"><span class="play-icon" aria-hidden="true">▶</span></a><div><span class="section-label">Mensajes</span><h2>Palabra que edifica<br>tu vida</h2><p>Revive nuestros mensajes, profundiza en la Palabra y sigue creciendo en tu caminar con Dios a través de nuestro canal de YouTube.</p><a class="button button-navy" href="https://www.youtube.com/@ishekinahtc"><span aria-hidden="true">▶</span> Ver mensajes en YouTube <span aria-hidden="true">→</span></a></div></div></section>
+  <section class="pending wrap" id="en-preparacion"><p><strong>Estamos preparando este espacio.</strong> Las páginas de nuestra historia, ministerios, contacto y dádivas se incorporarán en las próximas etapas.</p></section>
+</main>
+<footer class="footer"><div class="wrap footer-grid"><div><a class="footer-brand" href="<?php echo esc_url( $home ); ?>"><img src="<?php echo esc_url( get_template_directory_uri() . '/assets/logo.jpg' ); ?>" alt=""><span>SHEKINAH TC<small>TEMPLO CENTRAL</small></span></a><p>Una iglesia en Santo Domingo, comprometida con amar a Dios, servir a las personas y edificar una generación que viva para Cristo.</p></div><div><h3>Enlaces</h3><a href="<?php echo esc_url( $home ); ?>">Inicio</a><a href="<?php echo esc_url( $pending ); ?>">Nosotros</a><a href="<?php echo esc_url( $pending ); ?>">Conéctate</a><a href="https://www.youtube.com/@ishekinahtc">Multimedia</a><a href="<?php echo esc_url( $pending ); ?>">Dádivas</a><a href="#visitanos">Visítanos</a></div><div><h3>Nuestros encuentros</h3><p><strong>Domingos</strong><br>9:30 a. m. y 11:30 a. m.</p><p><strong>Martes</strong><br>7:30 p. m.</p></div><div><h3>Visítanos</h3><p>Av. 27 de Febrero #332, Bella Vista<br>Santo Domingo, República Dominicana</p><div class="social-links"><a href="https://www.youtube.com/@ishekinahtc">YouTube</a><a href="https://www.instagram.com/shekinahtc/">Instagram</a></div></div></div><div class="wrap footer-bottom">© <?php echo esc_html( gmdate( 'Y' ) ); ?> Shekinah TC Templo Central. Todos los derechos reservados.</div></footer>
+<?php wp_footer(); ?></body></html>
